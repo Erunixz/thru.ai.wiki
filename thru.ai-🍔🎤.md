@@ -1,4 +1,4 @@
-<html><head></head><body><h1>thru.ai 🍔🎤</h1>
+<html><head></head><body>
 <p><strong>AI-powered drive-through ordering system built for the 2026 Mac-a-Thon.</strong></p>
 <p>thru.ai is a complete drive-through ordering solution featuring real-time voice AI ordering, a modern touch-screen kiosk interface, and a kitchen display system. Built with ElevenLabs' Conversational AI Agent for natural voice interactions and a React-based frontend.</p>
 <hr>
